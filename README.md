@@ -1,16 +1,24 @@
-## Hi there 👋
+# Priyanshu
 
-<!--
-**Priyanshu-alt35/Priyanshu-alt35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer • DAW Artist  |  Kolkata
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Recents
+
+- **OpenBase** — Platform As A Service for delpoying Frontend, Backend files, Realtime Database and free Cloud Storage.
+- **Vibespace** — Music Uploading platform, made for beginners.
+- **FixMyPC** — Collaborative troubleshooting workflow for technicians and users.
+
+## Stack
+
+`HTML` `CSS` `Vanilla JS` `Node JS` `Git`
+
+## Notes
+
+<details>
+<summary> How I build </summary>
+
+Clean, minimal UI design. Made for beginners.
+
+</details>
